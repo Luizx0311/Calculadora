@@ -1,0 +1,1 @@
+Esse projeto é a minha versão de uma calculadora, também é o primeiro projeto de fato que coloquei no GitHub.
